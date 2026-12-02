@@ -1,0 +1,51 @@
+rank,raw_feature,feature_label,mean_abs_shap,mean_shap,value_shap_corr,direction_summary
+1,cat__Contract_Month-to-month,Contract Type: Month-to-month,0.067201,-0.010494,0.9823,Higher value increases churn risk
+2,cat__InternetService_Fiber optic,Internet Service: Fiber optic,0.045317,-0.008783,0.9745,Higher value increases churn risk
+3,num__tenure,Tenure (months),0.04268,-0.013419,-0.8604,Higher value decreases churn risk
+4,cat__Contract_Two year,Contract Type: Two year,0.033445,0.002939,-0.9877,Higher value decreases churn risk
+5,cat__OnlineSecurity_No,Online Security: No,0.03261,-0.006455,0.9792,Higher value increases churn risk
+6,cat__TechSupport_No,Tech Support: No,0.029628,-0.003687,0.9814,Higher value increases churn risk
+7,cat__PaymentMethod_Electronic check,Payment Method: Electronic check,0.027401,-0.004705,0.9664,Higher value increases churn risk
+8,num__TotalCharges,Total Charges ($),0.024208,-0.011395,-0.6405,Higher value decreases churn risk
+9,cat__tenure_group_0-12m,Tenure Group: 0-12m,0.021048,-0.004775,0.9726,Higher value increases churn risk
+10,num__MonthlyCharges,Monthly Charges ($),0.020869,-0.009165,0.7659,Higher value increases churn risk
+11,cat__tenure_group_49-72+m,Tenure Group: 49-72+m,0.017783,-0.001528,-0.9599,Higher value decreases churn risk
+12,cat__InternetService_DSL,Internet Service: DSL,0.016289,-0.001307,-0.9444,Higher value decreases churn risk
+13,cat__OnlineBackup_No,Online Backup: No,0.011566,-0.002442,0.936,Higher value increases churn risk
+14,cat__Contract_One year,Contract Type: One year,0.011461,-0.003272,-0.8836,Higher value decreases churn risk
+15,cat__PaperlessBilling_Yes,Paperless Billing: Yes,0.00906,-0.000719,0.9137,Higher value increases churn risk
+16,cat__OnlineSecurity_Yes,Online Security: Yes,0.008515,-0.00121,-0.9346,Higher value decreases churn risk
+17,cat__TechSupport_Yes,Tech Support: Yes,0.008005,-0.000773,-0.9261,Higher value decreases churn risk
+18,cat__PaperlessBilling_No,Paperless Billing: No,0.007106,-0.000726,-0.8993,Higher value decreases churn risk
+19,cat__StreamingMovies_Yes,Streaming Movies: Yes,0.006978,-0.001716,0.8773,Higher value increases churn risk
+20,cat__InternetService_No,Internet Service: No,0.006594,0.000628,-0.9696,Higher value decreases churn risk
+21,cat__StreamingTV_Yes,Streaming TV: Yes,0.005826,-0.001136,0.892,Higher value increases churn risk
+22,cat__DeviceProtection_No internet service,Device Protection: No internet service,0.0057,-0.000178,-0.9674,Higher value decreases churn risk
+23,cat__OnlineSecurity_No internet service,Online Security: No internet service,0.005385,0.000358,-0.9417,Higher value decreases churn risk
+24,cat__DeviceProtection_No,Device Protection: No,0.00517,-0.001353,0.8946,Higher value increases churn risk
+25,cat__StreamingMovies_No,Streaming Movies: No,0.004995,-9.3e-05,-0.7657,Higher value decreases churn risk
+26,cat__StreamingMovies_No internet service,Streaming Movies: No internet service,0.004693,0.000209,-0.9673,Higher value decreases churn risk
+27,cat__MultipleLines_Yes,Multiple Lines: Yes,0.004666,-0.000908,0.806,Higher value increases churn risk
+28,cat__StreamingTV_No internet service,Streaming TV: No internet service,0.004595,4.3e-05,-0.9614,Higher value decreases churn risk
+29,cat__TechSupport_No internet service,Tech Support: No internet service,0.004526,0.000345,-0.9552,Higher value decreases churn risk
+30,cat__MultipleLines_No,Multiple Lines: No,0.004498,-0.000819,-0.8483,Higher value decreases churn risk
+31,cat__tenure_group_25-48m,Tenure Group: 25-48m,0.004482,-0.000318,-0.8933,Higher value decreases churn risk
+32,cat__OnlineBackup_No internet service,Online Backup: No internet service,0.004393,0.00054,-0.9678,Higher value decreases churn risk
+33,cat__StreamingTV_No,Streaming TV: No,0.003625,-0.000123,-0.8268,Higher value decreases churn risk
+34,num__service_count,Active Service Count,0.003539,-0.001662,0.2343,Higher value increases churn risk
+35,cat__OnlineBackup_Yes,Online Backup: Yes,0.00348,-0.000683,-0.8091,Higher value decreases churn risk
+36,cat__Dependents_No,Dependents: No,0.003373,-0.000578,0.8293,Higher value increases churn risk
+37,bin__SeniorCitizen,Senior Citizen (0/1),0.003295,-6.1e-05,0.8526,Higher value increases churn risk
+38,cat__Dependents_Yes,Dependents: Yes,0.003147,-0.000379,-0.7934,Higher value decreases churn risk
+39,cat__PaymentMethod_Bank transfer (automatic),Payment Method: Bank transfer (automatic),0.002927,-0.000317,-0.768,Higher value decreases churn risk
+40,cat__gender_Male,Gender: Male,0.002223,-0.000453,0.0402,Mixed / context-dependent effect
+41,cat__Partner_No,Partner: No,0.002188,-0.000595,0.6201,Higher value increases churn risk
+42,cat__Partner_Yes,Partner: Yes,0.002135,-0.000364,-0.7212,Higher value decreases churn risk
+43,cat__gender_Female,Gender: Female,0.001997,-0.000567,-0.3803,Higher value decreases churn risk
+44,cat__PaymentMethod_Mailed check,Payment Method: Mailed check,0.001971,-0.000707,-0.6183,Higher value decreases churn risk
+45,cat__PaymentMethod_Credit card (automatic),Payment Method: Credit card (automatic),0.001803,-0.000464,-0.7,Higher value decreases churn risk
+46,cat__tenure_group_13-24m,Tenure Group: 13-24m,0.001419,-0.000491,-0.3172,Higher value decreases churn risk
+47,cat__MultipleLines_No phone service,Multiple Lines: No phone service,0.001297,-0.000454,0.7259,Higher value increases churn risk
+48,cat__PhoneService_No,Phone Service: No,0.001292,-0.000483,0.7676,Higher value increases churn risk
+49,cat__PhoneService_Yes,Phone Service: Yes,0.001085,-0.000486,-0.5757,Higher value decreases churn risk
+50,cat__DeviceProtection_Yes,Device Protection: Yes,0.001039,-0.000133,-0.4226,Higher value decreases churn risk

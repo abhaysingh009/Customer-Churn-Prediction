@@ -1,0 +1,5 @@
+model_name,is_reference_baseline,accuracy,precision,recall,f1_score,roc_auc,pr_auc
+Logistic Regression,False,0.7984,0.651,0.5187,0.5774,0.8422,0.6362
+Random Forest,False,0.7757,0.5973,0.4759,0.5298,0.8221,0.6098
+Decision Tree,False,0.726,0.4842,0.492,0.4881,0.6511,0.3731
+Dummy Classifier,True,0.7346,0.0,0.0,0.0,0.5,0.2654

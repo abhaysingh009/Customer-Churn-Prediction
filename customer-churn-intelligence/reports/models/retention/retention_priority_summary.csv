@@ -1,0 +1,4 @@
+priority_tier,customer_count,customer_pct,total_monthly_charges,avg_monthly_charges,avg_churn_probability_pct
+Priority 1 - Immediate Outreach,432,30.66,32886.85,76.13,76.98
+Priority 2 - Proactive Nurture,348,24.7,24186.65,69.5,44.67
+Priority 3 - Standard Loyalty,629,44.64,33227.7,52.83,11.75

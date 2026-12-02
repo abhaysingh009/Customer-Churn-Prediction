@@ -1,0 +1,5 @@
+{
+  "model_name": "Random Forest",
+  "selected_threshold": 0.6,
+  "selection_criterion": "Maximum F1-score on dedicated 20% stratified validation subset"
+}

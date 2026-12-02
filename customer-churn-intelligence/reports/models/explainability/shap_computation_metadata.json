@@ -1,0 +1,12 @@
+{
+  "model_path": "models\\optimized\\revision_1\\best_tuned_model_refit.joblib",
+  "threshold_path": "models\\optimized\\revision_1\\selected_threshold.json",
+  "shap_version": "0.54.1",
+  "sample_size": 500,
+  "random_state": 42,
+  "class_explained": "Churn = Yes (class index 1)",
+  "output_scale": "probability",
+  "n_features": 50,
+  "base_value_churn_yes": 0.500261,
+  "timestamp_utc": "2026-11-27T09:57:14.134082+00:00"
+}

@@ -1,0 +1,9 @@
+risk_level,Contract,customer_count,pct_within_risk
+Low Risk,Two year,323,51.35
+Low Risk,One year,208,33.07
+Low Risk,Month-to-month,98,15.58
+Medium Risk,Month-to-month,245,70.4
+Medium Risk,One year,90,25.86
+Medium Risk,Two year,13,3.74
+High Risk,Month-to-month,430,99.54
+High Risk,One year,2,0.46

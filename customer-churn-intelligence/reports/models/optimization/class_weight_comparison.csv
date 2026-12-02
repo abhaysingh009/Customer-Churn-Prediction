@@ -1,0 +1,7 @@
+model_family,class_weight,cv_precision_mean,cv_recall_mean,cv_f1_mean,cv_f1_std,cv_roc_auc_mean,cv_pr_auc_mean,oof_fp,oof_fn,oof_tp,oof_tn
+Logistic Regression,Standard (None),0.6662,0.5344,0.5924,0.0232,0.8465,0.6651,401,696,799,3738
+Logistic Regression,Balanced,0.5179,0.7967,0.6275,0.0203,0.8463,0.6642,1109,304,1191,3030
+Decision Tree,Standard (None),0.5001,0.5003,0.4997,0.019,0.66,0.3834,749,747,748,3390
+Decision Tree,Balanced,0.5169,0.5084,0.5125,0.0262,0.6686,0.3946,710,735,760,3429
+Random Forest,Standard (None),0.6309,0.4729,0.5404,0.0241,0.8206,0.6109,415,788,707,3724
+Random Forest,Balanced,0.5681,0.6361,0.6,0.0209,0.8252,0.6104,723,544,951,3416

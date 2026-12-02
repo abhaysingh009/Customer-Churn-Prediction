@@ -1,0 +1,30 @@
+{
+  "model_artifact": "models\\optimized\\revision_1\\best_tuned_model_refit.joblib",
+  "threshold_artifact": "models\\optimized\\revision_1\\selected_threshold.json",
+  "risk_boundaries": {
+    "Low Risk": "[0.00, 0.30)",
+    "Medium Risk": "[0.30, 0.60)",
+    "High Risk": "[0.60, 1.00]"
+  },
+  "low_max": 0.3,
+  "high_min": 0.6,
+  "boundary_notes": "High-risk boundary (0.60) is aligned with Phase 5 revision_1 selected classification threshold. Low/medium boundary (0.30) is an initial business rule, not tuned on test data.",
+  "dataset_used": "data\\raw\\WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "evaluation_split": "held_out_test_set",
+  "sample_size": 1409,
+  "test_size": 0.2,
+  "random_state": 42,
+  "positive_class_explained": "Churn = Yes (class index 1)",
+  "overall_avg_churn_probability": 0.3988,
+  "counts_by_risk": {
+    "Low Risk": 629,
+    "Medium Risk": 348,
+    "High Risk": 432
+  },
+  "pcts_by_risk": {
+    "Low Risk": 44.64,
+    "Medium Risk": 24.7,
+    "High Risk": 30.66
+  },
+  "timestamp_utc": "2026-11-27T10:04:38.902840+00:00"
+}

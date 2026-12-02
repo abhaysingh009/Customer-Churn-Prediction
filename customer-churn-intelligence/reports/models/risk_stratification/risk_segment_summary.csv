@@ -1,0 +1,4 @@
+risk_level,customer_count,customer_pct,avg_churn_probability,avg_churn_probability_pct,avg_monthly_charges,avg_tenure,actual_churn_count,actual_churn_rate_pct
+Low Risk,629,44.64,0.1175,11.75,52.83,46.6,35,5.56
+Medium Risk,348,24.7,0.4467,44.67,69.5,28.71,92,26.44
+High Risk,432,30.66,0.7698,76.98,76.13,13.12,247,57.18

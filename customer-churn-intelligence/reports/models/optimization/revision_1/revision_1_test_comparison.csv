@@ -1,0 +1,5 @@
+model_label,threshold,accuracy,precision,recall,f1_score,roc_auc,pr_auc
+Phase 4 LR Baseline (Authoritative),0.5,0.7984,0.651,0.5187,0.5774,0.8422,0.6362
+Phase 4 RF Baseline (Authoritative),0.5,0.7757,0.5973,0.4759,0.5298,0.8221,0.6098
+Refitted Tuned Best @ 0.50,0.5,0.7566,0.528,0.7807,0.63,0.8411,0.6466
+Refitted Tuned Best @ Selected Threshold,0.6,0.7786,0.5718,0.6604,0.6129,0.8411,0.6466

@@ -1,0 +1,260 @@
+{
+  "training_timestamp_utc": "2026-11-27T09:23:00.688183+00:00",
+  "training_dataset": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+  "positive_class": "Churn = Yes (1)",
+  "random_seed": 42,
+  "feature_configuration": {
+    "numerical": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges",
+      "service_count"
+    ],
+    "binary": [
+      "SeniorCitizen"
+    ],
+    "categorical": [
+      "gender",
+      "Partner",
+      "Dependents",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod",
+      "tenure_group"
+    ]
+  },
+  "split_configuration": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_distribution": {
+      "total": 5634,
+      "class_0_no": 4139,
+      "class_1_yes": 1495,
+      "churn_rate_pct": 26.54
+    },
+    "test_distribution": {
+      "total": 1409,
+      "class_0_no": 1035,
+      "class_1_yes": 374,
+      "churn_rate_pct": 26.54
+    }
+  },
+  "serialization_warning": "joblib artifacts execute arbitrary Python objects on load; only load artifacts from trusted sources.",
+  "artifacts": {
+    "Dummy Classifier": "dummy_classifier.joblib",
+    "Logistic Regression": "logistic_regression.joblib",
+    "Decision Tree": "decision_tree.joblib",
+    "Random Forest": "random_forest.joblib"
+  },
+  "evaluation_metrics": {
+    "Dummy Classifier": {
+      "model_name": "Dummy Classifier",
+      "is_reference_baseline": true,
+      "positive_class": "Yes (1)",
+      "metrics": {
+        "accuracy": 0.7346,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.5,
+        "pr_auc": 0.2654
+      },
+      "confusion_matrix": [
+        [
+          1035,
+          0
+        ],
+        [
+          374,
+          0
+        ]
+      ],
+      "classification_report": {
+        "No (0)": {
+          "precision": 0.7345635202271115,
+          "recall": 1.0,
+          "f1-score": 0.8469721767594108,
+          "support": 1035.0
+        },
+        "Yes (1)": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 374.0
+        },
+        "accuracy": 0.7345635202271115,
+        "macro avg": {
+          "precision": 0.36728176011355573,
+          "recall": 0.5,
+          "f1-score": 0.4234860883797054,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.539583565248446,
+          "recall": 0.7345635202271115,
+          "f1-score": 0.6221548636948121,
+          "support": 1409.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "model_name": "Logistic Regression",
+      "is_reference_baseline": false,
+      "positive_class": "Yes (1)",
+      "metrics": {
+        "accuracy": 0.7984,
+        "precision": 0.651,
+        "recall": 0.5187,
+        "f1_score": 0.5774,
+        "roc_auc": 0.8422,
+        "pr_auc": 0.6362
+      },
+      "confusion_matrix": [
+        [
+          931,
+          104
+        ],
+        [
+          180,
+          194
+        ]
+      ],
+      "classification_report": {
+        "No (0)": {
+          "precision": 0.8379837983798379,
+          "recall": 0.8995169082125604,
+          "f1-score": 0.8676607642124884,
+          "support": 1035.0
+        },
+        "Yes (1)": {
+          "precision": 0.6510067114093959,
+          "recall": 0.5187165775401069,
+          "f1-score": 0.5773809523809523,
+          "support": 374.0
+        },
+        "accuracy": 0.7984386089425124,
+        "macro avg": {
+          "precision": 0.7444952548946169,
+          "recall": 0.7091167428763336,
+          "f1-score": 0.7225208582967204,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7883532586162146,
+          "recall": 0.7984386089425124,
+          "f1-score": 0.790609912810789,
+          "support": 1409.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "model_name": "Decision Tree",
+      "is_reference_baseline": false,
+      "positive_class": "Yes (1)",
+      "metrics": {
+        "accuracy": 0.726,
+        "precision": 0.4842,
+        "recall": 0.492,
+        "f1_score": 0.4881,
+        "roc_auc": 0.6511,
+        "pr_auc": 0.3731
+      },
+      "confusion_matrix": [
+        [
+          839,
+          196
+        ],
+        [
+          190,
+          184
+        ]
+      ],
+      "classification_report": {
+        "No (0)": {
+          "precision": 0.815354713313897,
+          "recall": 0.8106280193236715,
+          "f1-score": 0.812984496124031,
+          "support": 1035.0
+        },
+        "Yes (1)": {
+          "precision": 0.4842105263157895,
+          "recall": 0.4919786096256685,
+          "f1-score": 0.4880636604774536,
+          "support": 374.0
+        },
+        "accuracy": 0.7260468417317246,
+        "macro avg": {
+          "precision": 0.6497826198148432,
+          "recall": 0.6513033144746699,
+          "f1-score": 0.6505240783007423,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7274569660198643,
+          "recall": 0.7260468417317246,
+          "f1-score": 0.7267386533051382,
+          "support": 1409.0
+        }
+      }
+    },
+    "Random Forest": {
+      "model_name": "Random Forest",
+      "is_reference_baseline": false,
+      "positive_class": "Yes (1)",
+      "metrics": {
+        "accuracy": 0.7757,
+        "precision": 0.5973,
+        "recall": 0.4759,
+        "f1_score": 0.5298,
+        "roc_auc": 0.8221,
+        "pr_auc": 0.6098
+      },
+      "confusion_matrix": [
+        [
+          915,
+          120
+        ],
+        [
+          196,
+          178
+        ]
+      ],
+      "classification_report": {
+        "No (0)": {
+          "precision": 0.8235823582358236,
+          "recall": 0.8840579710144928,
+          "f1-score": 0.8527493010251631,
+          "support": 1035.0
+        },
+        "Yes (1)": {
+          "precision": 0.5973154362416108,
+          "recall": 0.47593582887700536,
+          "f1-score": 0.5297619047619048,
+          "support": 374.0
+        },
+        "accuracy": 0.7757274662881476,
+        "macro avg": {
+          "precision": 0.7104488972387172,
+          "recall": 0.6799968999457491,
+          "f1-score": 0.6912556028935339,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7635228629726328,
+          "recall": 0.7757274662881476,
+          "f1-score": 0.7670166635500328,
+          "support": 1409.0
+        }
+      }
+    }
+  }
+}

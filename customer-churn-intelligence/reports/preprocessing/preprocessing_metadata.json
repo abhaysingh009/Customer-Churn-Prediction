@@ -1,0 +1,174 @@
+{
+  "cleaning_summary": {
+    "rows_before": 7043,
+    "rows_after": 7043,
+    "rows_dropped": 0,
+    "drop_reason": "None (all records retained; TotalCharges NaNs handled by pipeline imputer).",
+    "columns_before": 21,
+    "columns_after": 21,
+    "missing_before": {},
+    "missing_after": {
+      "TotalCharges": 11
+    },
+    "invalid_values_detected": {
+      "TotalCharges_blank_strings": 11,
+      "TotalCharges_blank_with_tenure_zero": 11
+    },
+    "transformations_applied": [
+      "Stripped leading/trailing whitespace from string columns.",
+      "Converted TotalCharges from string to float64 (11 blank entries coerced to NaN; 11 have tenure == 0)."
+    ]
+  },
+  "target_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "feature_lists": {
+    "numerical": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges",
+      "service_count"
+    ],
+    "binary": [
+      "SeniorCitizen"
+    ],
+    "categorical": [
+      "gender",
+      "Partner",
+      "Dependents",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod",
+      "tenure_group"
+    ]
+  },
+  "split_info": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_distribution": {
+      "total": 5634,
+      "class_0_no": 4139,
+      "class_1_yes": 1495,
+      "churn_rate_pct": 26.54
+    },
+    "test_distribution": {
+      "total": 1409,
+      "class_0_no": 1035,
+      "class_1_yes": 374,
+      "churn_rate_pct": 26.54
+    }
+  },
+  "preprocessing_info": {
+    "X_train_raw_shape": [
+      5634,
+      21
+    ],
+    "X_test_raw_shape": [
+      1409,
+      21
+    ],
+    "X_train_transformed_shape": [
+      5634,
+      50
+    ],
+    "X_test_transformed_shape": [
+      1409,
+      50
+    ],
+    "train_missing_after_transform": 0,
+    "test_missing_after_transform": 0,
+    "output_feature_count": 50,
+    "output_feature_names": [
+      "num__tenure",
+      "num__MonthlyCharges",
+      "num__TotalCharges",
+      "num__service_count",
+      "bin__SeniorCitizen",
+      "cat__gender_Female",
+      "cat__gender_Male",
+      "cat__Partner_No",
+      "cat__Partner_Yes",
+      "cat__Dependents_No",
+      "cat__Dependents_Yes",
+      "cat__PhoneService_No",
+      "cat__PhoneService_Yes",
+      "cat__MultipleLines_No",
+      "cat__MultipleLines_No phone service",
+      "cat__MultipleLines_Yes",
+      "cat__InternetService_DSL",
+      "cat__InternetService_Fiber optic",
+      "cat__InternetService_No",
+      "cat__OnlineSecurity_No",
+      "cat__OnlineSecurity_No internet service",
+      "cat__OnlineSecurity_Yes",
+      "cat__OnlineBackup_No",
+      "cat__OnlineBackup_No internet service",
+      "cat__OnlineBackup_Yes",
+      "cat__DeviceProtection_No",
+      "cat__DeviceProtection_No internet service",
+      "cat__DeviceProtection_Yes",
+      "cat__TechSupport_No",
+      "cat__TechSupport_No internet service",
+      "cat__TechSupport_Yes",
+      "cat__StreamingTV_No",
+      "cat__StreamingTV_No internet service",
+      "cat__StreamingTV_Yes",
+      "cat__StreamingMovies_No",
+      "cat__StreamingMovies_No internet service",
+      "cat__StreamingMovies_Yes",
+      "cat__Contract_Month-to-month",
+      "cat__Contract_One year",
+      "cat__Contract_Two year",
+      "cat__PaperlessBilling_No",
+      "cat__PaperlessBilling_Yes",
+      "cat__PaymentMethod_Bank transfer (automatic)",
+      "cat__PaymentMethod_Credit card (automatic)",
+      "cat__PaymentMethod_Electronic check",
+      "cat__PaymentMethod_Mailed check",
+      "cat__tenure_group_0-12m",
+      "cat__tenure_group_13-24m",
+      "cat__tenure_group_25-48m",
+      "cat__tenure_group_49-72+m"
+    ]
+  },
+  "feature_engineering": [
+    {
+      "feature_name": "service_count",
+      "status": "Implemented",
+      "definition": "Integer count (0-9) of active services: sum of 'Yes' across PhoneService, MultipleLines, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies, plus 1 if InternetService != 'No'.",
+      "rationale": "Summarizes overall service bundle depth and product stickiness in a single interpretable numerical feature without causing zero-division issues.",
+      "limitations": "Treats all services with equal weight and assumes standard Telco service column names; missing optional service columns are safely skipped."
+    },
+    {
+      "feature_name": "tenure_group",
+      "status": "Implemented",
+      "definition": "Categorical tenure band: '0-12m' (0<=tenure<=12), '13-24m' (13-24), '25-48m' (25-48), '49-72+m' (>48).",
+      "rationale": "Phase 2 EDA showed non-linear churn decay across tenure (47.44% in 0-12m vs 9.51% in 49-72+m). Binning helps linear models capture this step-down.",
+      "limitations": "Discretizes continuous tenure; boundary choices are domain-driven and may be redundant for tree-based models."
+    },
+    {
+      "feature_name": "avg_charges_per_tenure",
+      "status": "Deferred (Candidate)",
+      "definition": "TotalCharges / tenure (fallback to MonthlyCharges when tenure == 0).",
+      "rationale": "Could approximate historical average monthly spend vs current MonthlyCharges.",
+      "limitations": "Strongly collinear with MonthlyCharges (TotalCharges \u2248 tenure * MonthlyCharges) and requires special-case handling for tenure == 0. Deferred to Phase 4/5 ablation."
+    },
+    {
+      "feature_name": "is_new_customer",
+      "status": "Deferred (Candidate)",
+      "definition": "Binary indicator for tenure <= 12 months.",
+      "rationale": "Flags high-risk early-tenure customers.",
+      "limitations": "Redundant with the '0-12m' category in tenure_group."
+    }
+  ]
+}

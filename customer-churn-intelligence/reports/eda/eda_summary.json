@@ -1,0 +1,859 @@
+{
+  "data_quality_notes": {
+    "total_charges_converted_from_string": true,
+    "total_charges_whitespace_or_empty_to_nan": 11,
+    "total_charges_total_missing": 11,
+    "total_charges_preexisting_nan": 0
+  },
+  "dataset_overview": {
+    "total_customers": 7043,
+    "total_columns": 21,
+    "numerical_column_count": 3,
+    "categorical_column_count": 16,
+    "numerical_columns": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges"
+    ],
+    "categorical_columns": [
+      "gender",
+      "SeniorCitizen",
+      "Partner",
+      "Dependents",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod"
+    ],
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "churn_rate_pct": 26.54,
+    "retention_rate_pct": 73.46,
+    "target_present": true
+  },
+  "churn_summary": {
+    "target_present": true,
+    "churn_count": 1869,
+    "non_churn_count": 5174,
+    "churn_pct": 26.54,
+    "retention_pct": 73.46,
+    "imbalance_ratio_no_to_yes": 2.77
+  },
+  "numerical_summary": {
+    "tenure": {
+      "overall": {
+        "count": 7043,
+        "missing": 0,
+        "mean": 32.37,
+        "std": 24.56,
+        "min": 0.0,
+        "q25": 9.0,
+        "median": 29.0,
+        "q75": 55.0,
+        "max": 72.0,
+        "iqr_outlier_count": 0
+      },
+      "by_churn": {
+        "Yes": {
+          "count": 1869,
+          "missing": 0,
+          "mean": 17.98,
+          "std": 19.53,
+          "min": 1.0,
+          "q25": 2.0,
+          "median": 10.0,
+          "q75": 29.0,
+          "max": 72.0,
+          "iqr_outlier_count": 23
+        },
+        "No": {
+          "count": 5174,
+          "missing": 0,
+          "mean": 37.57,
+          "std": 24.11,
+          "min": 0.0,
+          "q25": 15.0,
+          "median": 38.0,
+          "q75": 61.0,
+          "max": 72.0,
+          "iqr_outlier_count": 0
+        }
+      }
+    },
+    "MonthlyCharges": {
+      "overall": {
+        "count": 7043,
+        "missing": 0,
+        "mean": 64.76,
+        "std": 30.09,
+        "min": 18.25,
+        "q25": 35.5,
+        "median": 70.35,
+        "q75": 89.85,
+        "max": 118.75,
+        "iqr_outlier_count": 0
+      },
+      "by_churn": {
+        "Yes": {
+          "count": 1869,
+          "missing": 0,
+          "mean": 74.44,
+          "std": 24.67,
+          "min": 18.85,
+          "q25": 56.15,
+          "median": 79.65,
+          "q75": 94.2,
+          "max": 118.35,
+          "iqr_outlier_count": 0
+        },
+        "No": {
+          "count": 5174,
+          "missing": 0,
+          "mean": 61.27,
+          "std": 31.09,
+          "min": 18.25,
+          "q25": 25.1,
+          "median": 64.43,
+          "q75": 88.4,
+          "max": 118.75,
+          "iqr_outlier_count": 0
+        }
+      }
+    },
+    "TotalCharges": {
+      "overall": {
+        "count": 7032,
+        "missing": 11,
+        "mean": 2283.3,
+        "std": 2266.77,
+        "min": 18.8,
+        "q25": 401.45,
+        "median": 1397.47,
+        "q75": 3794.74,
+        "max": 8684.8,
+        "iqr_outlier_count": 0
+      },
+      "by_churn": {
+        "Yes": {
+          "count": 1869,
+          "missing": 0,
+          "mean": 1531.8,
+          "std": 1890.82,
+          "min": 18.85,
+          "q25": 134.5,
+          "median": 703.55,
+          "q75": 2331.3,
+          "max": 8684.8,
+          "iqr_outlier_count": 109
+        },
+        "No": {
+          "count": 5163,
+          "missing": 11,
+          "mean": 2555.34,
+          "std": 2329.46,
+          "min": 18.8,
+          "q25": 577.83,
+          "median": 1683.6,
+          "q75": 4264.12,
+          "max": 8672.45,
+          "iqr_outlier_count": 0
+        }
+      }
+    }
+  },
+  "tenure_group_analysis": [
+    {
+      "tenure_group": "0-12 months",
+      "customer_count": 2186,
+      "churn_count": 1037,
+      "retained_count": 1149,
+      "churn_rate_pct": 47.44,
+      "retention_rate_pct": 52.56,
+      "pct_of_total": 31.04
+    },
+    {
+      "tenure_group": "13-24 months",
+      "customer_count": 1024,
+      "churn_count": 294,
+      "retained_count": 730,
+      "churn_rate_pct": 28.71,
+      "retention_rate_pct": 71.29,
+      "pct_of_total": 14.54
+    },
+    {
+      "tenure_group": "25-48 months",
+      "customer_count": 1594,
+      "churn_count": 325,
+      "retained_count": 1269,
+      "churn_rate_pct": 20.39,
+      "retention_rate_pct": 79.61,
+      "pct_of_total": 22.63
+    },
+    {
+      "tenure_group": "49-72+ months",
+      "customer_count": 2239,
+      "churn_count": 213,
+      "retained_count": 2026,
+      "churn_rate_pct": 9.51,
+      "retention_rate_pct": 90.49,
+      "pct_of_total": 31.79
+    }
+  ],
+  "categorical_analyses": {
+    "Contract": [
+      {
+        "category": "Month-to-month",
+        "customer_count": 3875,
+        "churn_count": 1655,
+        "retained_count": 2220,
+        "churn_rate_pct": 42.71,
+        "retention_rate_pct": 57.29,
+        "pct_of_total": 55.02
+      },
+      {
+        "category": "One year",
+        "customer_count": 1473,
+        "churn_count": 166,
+        "retained_count": 1307,
+        "churn_rate_pct": 11.27,
+        "retention_rate_pct": 88.73,
+        "pct_of_total": 20.91
+      },
+      {
+        "category": "Two year",
+        "customer_count": 1695,
+        "churn_count": 48,
+        "retained_count": 1647,
+        "churn_rate_pct": 2.83,
+        "retention_rate_pct": 97.17,
+        "pct_of_total": 24.07
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "category": "Yes",
+        "customer_count": 4171,
+        "churn_count": 1400,
+        "retained_count": 2771,
+        "churn_rate_pct": 33.57,
+        "retention_rate_pct": 66.43,
+        "pct_of_total": 59.22
+      },
+      {
+        "category": "No",
+        "customer_count": 2872,
+        "churn_count": 469,
+        "retained_count": 2403,
+        "churn_rate_pct": 16.33,
+        "retention_rate_pct": 83.67,
+        "pct_of_total": 40.78
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "category": "Electronic check",
+        "customer_count": 2365,
+        "churn_count": 1071,
+        "retained_count": 1294,
+        "churn_rate_pct": 45.29,
+        "retention_rate_pct": 54.71,
+        "pct_of_total": 33.58
+      },
+      {
+        "category": "Mailed check",
+        "customer_count": 1612,
+        "churn_count": 308,
+        "retained_count": 1304,
+        "churn_rate_pct": 19.11,
+        "retention_rate_pct": 80.89,
+        "pct_of_total": 22.89
+      },
+      {
+        "category": "Bank transfer (automatic)",
+        "customer_count": 1544,
+        "churn_count": 258,
+        "retained_count": 1286,
+        "churn_rate_pct": 16.71,
+        "retention_rate_pct": 83.29,
+        "pct_of_total": 21.92
+      },
+      {
+        "category": "Credit card (automatic)",
+        "customer_count": 1522,
+        "churn_count": 232,
+        "retained_count": 1290,
+        "churn_rate_pct": 15.24,
+        "retention_rate_pct": 84.76,
+        "pct_of_total": 21.61
+      }
+    ],
+    "PhoneService": [
+      {
+        "category": "Yes",
+        "customer_count": 6361,
+        "churn_count": 1699,
+        "retained_count": 4662,
+        "churn_rate_pct": 26.71,
+        "retention_rate_pct": 73.29,
+        "pct_of_total": 90.32
+      },
+      {
+        "category": "No",
+        "customer_count": 682,
+        "churn_count": 170,
+        "retained_count": 512,
+        "churn_rate_pct": 24.93,
+        "retention_rate_pct": 75.07,
+        "pct_of_total": 9.68
+      }
+    ],
+    "MultipleLines": [
+      {
+        "category": "Yes",
+        "customer_count": 2971,
+        "churn_count": 850,
+        "retained_count": 2121,
+        "churn_rate_pct": 28.61,
+        "retention_rate_pct": 71.39,
+        "pct_of_total": 42.18
+      },
+      {
+        "category": "No",
+        "customer_count": 3390,
+        "churn_count": 849,
+        "retained_count": 2541,
+        "churn_rate_pct": 25.04,
+        "retention_rate_pct": 74.96,
+        "pct_of_total": 48.13
+      },
+      {
+        "category": "No phone service",
+        "customer_count": 682,
+        "churn_count": 170,
+        "retained_count": 512,
+        "churn_rate_pct": 24.93,
+        "retention_rate_pct": 75.07,
+        "pct_of_total": 9.68
+      }
+    ],
+    "InternetService": [
+      {
+        "category": "Fiber optic",
+        "customer_count": 3096,
+        "churn_count": 1297,
+        "retained_count": 1799,
+        "churn_rate_pct": 41.89,
+        "retention_rate_pct": 58.11,
+        "pct_of_total": 43.96
+      },
+      {
+        "category": "DSL",
+        "customer_count": 2421,
+        "churn_count": 459,
+        "retained_count": 1962,
+        "churn_rate_pct": 18.96,
+        "retention_rate_pct": 81.04,
+        "pct_of_total": 34.37
+      },
+      {
+        "category": "No",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "OnlineSecurity": [
+      {
+        "category": "No",
+        "customer_count": 3498,
+        "churn_count": 1461,
+        "retained_count": 2037,
+        "churn_rate_pct": 41.77,
+        "retention_rate_pct": 58.23,
+        "pct_of_total": 49.67
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2019,
+        "churn_count": 295,
+        "retained_count": 1724,
+        "churn_rate_pct": 14.61,
+        "retention_rate_pct": 85.39,
+        "pct_of_total": 28.67
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "OnlineBackup": [
+      {
+        "category": "No",
+        "customer_count": 3088,
+        "churn_count": 1233,
+        "retained_count": 1855,
+        "churn_rate_pct": 39.93,
+        "retention_rate_pct": 60.07,
+        "pct_of_total": 43.84
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2429,
+        "churn_count": 523,
+        "retained_count": 1906,
+        "churn_rate_pct": 21.53,
+        "retention_rate_pct": 78.47,
+        "pct_of_total": 34.49
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "DeviceProtection": [
+      {
+        "category": "No",
+        "customer_count": 3095,
+        "churn_count": 1211,
+        "retained_count": 1884,
+        "churn_rate_pct": 39.13,
+        "retention_rate_pct": 60.87,
+        "pct_of_total": 43.94
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2422,
+        "churn_count": 545,
+        "retained_count": 1877,
+        "churn_rate_pct": 22.5,
+        "retention_rate_pct": 77.5,
+        "pct_of_total": 34.39
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "TechSupport": [
+      {
+        "category": "No",
+        "customer_count": 3473,
+        "churn_count": 1446,
+        "retained_count": 2027,
+        "churn_rate_pct": 41.64,
+        "retention_rate_pct": 58.36,
+        "pct_of_total": 49.31
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2044,
+        "churn_count": 310,
+        "retained_count": 1734,
+        "churn_rate_pct": 15.17,
+        "retention_rate_pct": 84.83,
+        "pct_of_total": 29.02
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "StreamingTV": [
+      {
+        "category": "No",
+        "customer_count": 2810,
+        "churn_count": 942,
+        "retained_count": 1868,
+        "churn_rate_pct": 33.52,
+        "retention_rate_pct": 66.48,
+        "pct_of_total": 39.9
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2707,
+        "churn_count": 814,
+        "retained_count": 1893,
+        "churn_rate_pct": 30.07,
+        "retention_rate_pct": 69.93,
+        "pct_of_total": 38.44
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "StreamingMovies": [
+      {
+        "category": "No",
+        "customer_count": 2785,
+        "churn_count": 938,
+        "retained_count": 1847,
+        "churn_rate_pct": 33.68,
+        "retention_rate_pct": 66.32,
+        "pct_of_total": 39.54
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2732,
+        "churn_count": 818,
+        "retained_count": 1914,
+        "churn_rate_pct": 29.94,
+        "retention_rate_pct": 70.06,
+        "pct_of_total": 38.79
+      },
+      {
+        "category": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "retained_count": 1413,
+        "churn_rate_pct": 7.4,
+        "retention_rate_pct": 92.6,
+        "pct_of_total": 21.67
+      }
+    ],
+    "gender": [
+      {
+        "category": "Female",
+        "customer_count": 3488,
+        "churn_count": 939,
+        "retained_count": 2549,
+        "churn_rate_pct": 26.92,
+        "retention_rate_pct": 73.08,
+        "pct_of_total": 49.52
+      },
+      {
+        "category": "Male",
+        "customer_count": 3555,
+        "churn_count": 930,
+        "retained_count": 2625,
+        "churn_rate_pct": 26.16,
+        "retention_rate_pct": 73.84,
+        "pct_of_total": 50.48
+      }
+    ],
+    "SeniorCitizen": [
+      {
+        "category": "Yes (1)",
+        "customer_count": 1142,
+        "churn_count": 476,
+        "retained_count": 666,
+        "churn_rate_pct": 41.68,
+        "retention_rate_pct": 58.32,
+        "pct_of_total": 16.21
+      },
+      {
+        "category": "No (0)",
+        "customer_count": 5901,
+        "churn_count": 1393,
+        "retained_count": 4508,
+        "churn_rate_pct": 23.61,
+        "retention_rate_pct": 76.39,
+        "pct_of_total": 83.79
+      }
+    ],
+    "Partner": [
+      {
+        "category": "No",
+        "customer_count": 3641,
+        "churn_count": 1200,
+        "retained_count": 2441,
+        "churn_rate_pct": 32.96,
+        "retention_rate_pct": 67.04,
+        "pct_of_total": 51.7
+      },
+      {
+        "category": "Yes",
+        "customer_count": 3402,
+        "churn_count": 669,
+        "retained_count": 2733,
+        "churn_rate_pct": 19.66,
+        "retention_rate_pct": 80.34,
+        "pct_of_total": 48.3
+      }
+    ],
+    "Dependents": [
+      {
+        "category": "No",
+        "customer_count": 4933,
+        "churn_count": 1543,
+        "retained_count": 3390,
+        "churn_rate_pct": 31.28,
+        "retention_rate_pct": 68.72,
+        "pct_of_total": 70.04
+      },
+      {
+        "category": "Yes",
+        "customer_count": 2110,
+        "churn_count": 326,
+        "retained_count": 1784,
+        "churn_rate_pct": 15.45,
+        "retention_rate_pct": 84.55,
+        "pct_of_total": 29.96
+      }
+    ]
+  },
+  "numerical_correlation": {
+    "tenure": {
+      "tenure": 1.0,
+      "MonthlyCharges": 0.2479,
+      "TotalCharges": 0.8259
+    },
+    "MonthlyCharges": {
+      "tenure": 0.2479,
+      "MonthlyCharges": 1.0,
+      "TotalCharges": 0.6511
+    },
+    "TotalCharges": {
+      "tenure": 0.8259,
+      "MonthlyCharges": 0.6511,
+      "TotalCharges": 1.0
+    }
+  },
+  "segment_analyses": {
+    "contract_by_tenure_group": [
+      {
+        "Contract": "Month-to-month",
+        "tenure_group": "0-12 months",
+        "customer_count": 1994,
+        "churn_count": 1024,
+        "churn_rate_pct": 51.35
+      },
+      {
+        "Contract": "Month-to-month",
+        "tenure_group": "13-24 months",
+        "customer_count": 737,
+        "churn_count": 278,
+        "churn_rate_pct": 37.72
+      },
+      {
+        "Contract": "Month-to-month",
+        "tenure_group": "25-48 months",
+        "customer_count": 802,
+        "churn_count": 264,
+        "churn_rate_pct": 32.92
+      },
+      {
+        "Contract": "Month-to-month",
+        "tenure_group": "49-72+ months",
+        "customer_count": 342,
+        "churn_count": 89,
+        "churn_rate_pct": 26.02
+      },
+      {
+        "Contract": "One year",
+        "tenure_group": "49-72+ months",
+        "customer_count": 634,
+        "churn_count": 82,
+        "churn_rate_pct": 12.93
+      },
+      {
+        "Contract": "One year",
+        "tenure_group": "25-48 months",
+        "customer_count": 518,
+        "churn_count": 55,
+        "churn_rate_pct": 10.62
+      },
+      {
+        "Contract": "One year",
+        "tenure_group": "0-12 months",
+        "customer_count": 124,
+        "churn_count": 13,
+        "churn_rate_pct": 10.48
+      },
+      {
+        "Contract": "One year",
+        "tenure_group": "13-24 months",
+        "customer_count": 197,
+        "churn_count": 16,
+        "churn_rate_pct": 8.12
+      },
+      {
+        "Contract": "Two year",
+        "tenure_group": "49-72+ months",
+        "customer_count": 1263,
+        "churn_count": 42,
+        "churn_rate_pct": 3.33
+      },
+      {
+        "Contract": "Two year",
+        "tenure_group": "25-48 months",
+        "customer_count": 274,
+        "churn_count": 6,
+        "churn_rate_pct": 2.19
+      },
+      {
+        "Contract": "Two year",
+        "tenure_group": "13-24 months",
+        "customer_count": 90,
+        "churn_count": 0,
+        "churn_rate_pct": 0.0
+      },
+      {
+        "Contract": "Two year",
+        "tenure_group": "0-12 months",
+        "customer_count": 68,
+        "churn_count": 0,
+        "churn_rate_pct": 0.0
+      }
+    ],
+    "contract_by_payment_method": [
+      {
+        "Contract": "Month-to-month",
+        "PaymentMethod": "Electronic check",
+        "customer_count": 1850,
+        "churn_count": 994,
+        "churn_rate_pct": 53.73
+      },
+      {
+        "Contract": "Month-to-month",
+        "PaymentMethod": "Bank transfer (automatic)",
+        "customer_count": 589,
+        "churn_count": 201,
+        "churn_rate_pct": 34.13
+      },
+      {
+        "Contract": "Month-to-month",
+        "PaymentMethod": "Credit card (automatic)",
+        "customer_count": 543,
+        "churn_count": 178,
+        "churn_rate_pct": 32.78
+      },
+      {
+        "Contract": "Month-to-month",
+        "PaymentMethod": "Mailed check",
+        "customer_count": 893,
+        "churn_count": 282,
+        "churn_rate_pct": 31.58
+      },
+      {
+        "Contract": "One year",
+        "PaymentMethod": "Electronic check",
+        "customer_count": 347,
+        "churn_count": 64,
+        "churn_rate_pct": 18.44
+      },
+      {
+        "Contract": "One year",
+        "PaymentMethod": "Credit card (automatic)",
+        "customer_count": 398,
+        "churn_count": 41,
+        "churn_rate_pct": 10.3
+      },
+      {
+        "Contract": "One year",
+        "PaymentMethod": "Bank transfer (automatic)",
+        "customer_count": 391,
+        "churn_count": 38,
+        "churn_rate_pct": 9.72
+      },
+      {
+        "Contract": "Two year",
+        "PaymentMethod": "Electronic check",
+        "customer_count": 168,
+        "churn_count": 13,
+        "churn_rate_pct": 7.74
+      },
+      {
+        "Contract": "One year",
+        "PaymentMethod": "Mailed check",
+        "customer_count": 337,
+        "churn_count": 23,
+        "churn_rate_pct": 6.82
+      },
+      {
+        "Contract": "Two year",
+        "PaymentMethod": "Bank transfer (automatic)",
+        "customer_count": 564,
+        "churn_count": 19,
+        "churn_rate_pct": 3.37
+      },
+      {
+        "Contract": "Two year",
+        "PaymentMethod": "Credit card (automatic)",
+        "customer_count": 581,
+        "churn_count": 13,
+        "churn_rate_pct": 2.24
+      },
+      {
+        "Contract": "Two year",
+        "PaymentMethod": "Mailed check",
+        "customer_count": 382,
+        "churn_count": 3,
+        "churn_rate_pct": 0.79
+      }
+    ],
+    "internet_service_by_tech_support": [
+      {
+        "InternetService": "Fiber optic",
+        "TechSupport": "No",
+        "customer_count": 2230,
+        "churn_count": 1101,
+        "churn_rate_pct": 49.37
+      },
+      {
+        "InternetService": "DSL",
+        "TechSupport": "No",
+        "customer_count": 1243,
+        "churn_count": 345,
+        "churn_rate_pct": 27.76
+      },
+      {
+        "InternetService": "Fiber optic",
+        "TechSupport": "Yes",
+        "customer_count": 866,
+        "churn_count": 196,
+        "churn_rate_pct": 22.63
+      },
+      {
+        "InternetService": "DSL",
+        "TechSupport": "Yes",
+        "customer_count": 1178,
+        "churn_count": 114,
+        "churn_rate_pct": 9.68
+      },
+      {
+        "InternetService": "No",
+        "TechSupport": "No internet service",
+        "customer_count": 1526,
+        "churn_count": 113,
+        "churn_rate_pct": 7.4
+      }
+    ]
+  }
+}

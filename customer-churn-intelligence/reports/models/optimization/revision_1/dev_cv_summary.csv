@@ -1,0 +1,4 @@
+model_name,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_precision_mean,cv_roc_auc_mean,cv_pr_auc_mean,fit_seconds,n_candidates
+Random Forest,"{'n_estimators': 100, 'min_samples_leaf': 5, 'max_depth': 10, 'class_weight': 'balanced'}",0.6318,0.0132,0.7718,0.5352,0.8436,0.6581,23.99,16
+Logistic Regression,"{'C': 0.1, 'class_weight': 'balanced'}",0.6311,0.01,0.801,0.5207,0.8439,0.6592,5.79,10
+Decision Tree,"{'class_weight': 'balanced', 'max_depth': 3, 'min_samples_leaf': 1, 'min_samples_split': 2}",0.6147,0.0262,0.7701,0.5116,0.8131,0.549,21.58,90

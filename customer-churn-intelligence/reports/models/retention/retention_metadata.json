@@ -1,0 +1,12 @@
+{
+  "model_artifact": "models\\optimized\\revision_1\\best_tuned_model_refit.joblib",
+  "threshold_artifact": "models\\optimized\\revision_1\\selected_threshold.json",
+  "evaluation_split": "held_out_test_set",
+  "sample_size": 1409,
+  "at_risk_count": 780,
+  "high_risk_count": 432,
+  "high_risk_monthly_revenue": 32886.85,
+  "total_at_risk_monthly_revenue": 57073.5,
+  "random_state": 42,
+  "timestamp_utc": "2026-11-27T10:13:55.601993+00:00"
+}

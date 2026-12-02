@@ -1,0 +1,5 @@
+{
+  "model_name": "Logistic Regression",
+  "selected_threshold": 0.55,
+  "selection_criterion": "Maximum OOF F1-score on training data"
+}
