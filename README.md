@@ -275,5 +275,3 @@ streamlit run app.py
 - Libraries: pandas, NumPy, scikit-learn, SHAP, FastAPI, React, and Recharts.
 
 ---
-
-**Developed as an Applied Predictive Analysis project by Abhay Pratap Singh, Mohit Raj Kashyap, and Divyanshu Agrawal.**
