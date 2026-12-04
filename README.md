@@ -255,7 +255,7 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
-To run the original Streamlit application instead:
+To run the original Streamlit application instead: -
 
 ```bash
 streamlit run app.py
